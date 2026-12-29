@@ -1,0 +1,5 @@
+#!name=flyint助手
+#!desc=flyint功能模块
+
+[Host]
+*.bestvmr.com = server:https://909721-7tu61wjvk9npao8x.alidns.com/dns-query
